@@ -1,0 +1,166 @@
+EFE LICENCE
+Version 1.0, 23 December 2026
+Copyright (c) 2026-2027 EFEMAN. All rights reserved.
+
+Nederlands: zie hieronder. Türkçe: aşağıya bakın. Español: véase más abajo.
+If the versions differ, the Dutch text applies.
+
+
+----------------------------------------------------------------------
+NEDERLANDS
+----------------------------------------------------------------------
+
+1. Waar deze licentie over gaat
+   "Het werk" is alles wat voor het project ZX Midi Studio (eerder MIDI
+   Studio 16) is gemaakt, ook scripts en ontwerpen.
+   "De code" is alle broncode daarvan, van alle versies, ook oudere
+   versies, proefcode en de code van de webpagina.
+   "Het eindproduct" is het kant-en-klare programma zoals EFEMAN dat
+   uitbrengt, en de webpagina zoals die in de browser te zien is.
+
+2. De code
+   Niemand krijgt toestemming om de code te gebruiken, te kopiëren, te
+   wijzigen, te verspreiden, te verkopen of in ander werk te verwerken,
+   ook niet gedeeltelijk. Dat de code ergens zichtbaar is, geeft geen
+   toestemming. Alleen EFEMAN kan vooraf en schriftelijk toestemming geven.
+
+3. Het eindproduct
+   Je mag het eindproduct gebruiken voor jezelf, privé en niet-zakelijk. Zakelijk gebruik,
+   doorverkopen, verhuren, verspreiden, aanpassen en terugvertalen naar
+   broncode zijn niet toegestaan zonder schriftelijke toestemming.
+   Muziek- en MIDI-bestanden die je met het eindproduct maakt of bewerkt,
+   vallen niet onder deze licentie. Deze licentie geeft geen rechten op
+   muziek van anderen.
+
+4. Onderdelen van anderen
+   Onderdelen van anderen, zoals .NET, NVorbis en de lettertypen Barlow en Barlow
+   Condensed, houden hun eigen licentie. Die gaat voor dat onderdeel voor.
+
+5. Geen garantie
+   Het werk wordt geleverd zoals het is, zonder garantie. EFEMAN is niet
+   aansprakelijk voor schade door het gebruik, voor zover de wet dat toestaat.
+
+6. Einde en wet
+   Wie zich niet aan deze licentie houdt, verliest het recht om het
+   eindproduct te gebruiken. Rechten die de wet je dwingend geeft, en rechten
+   die voortkomen uit de voorwaarden van GitHub, blijven gelden.
+
+
+----------------------------------------------------------------------
+ENGLISH
+----------------------------------------------------------------------
+
+1. What this licence covers
+   "The work" is everything made for the ZX Midi Studio project (formerly
+   MIDI Studio 16), including scripts and designs.
+   "The code" is all of its source code, in every version, including older
+   versions, test code and the code of the web page.
+   "The end product" is the finished program as released by EFEMAN, and the
+   web page as shown in a browser.
+
+2. The code
+   Nobody is given permission to use, copy, change, distribute or sell the
+   code, or to include it in other work, in whole or in part. The code being
+   visible somewhere is not permission. Only EFEMAN can give permission, in
+   writing and in advance.
+
+3. The end product
+   You may use the end product for yourself, privately and non-commercially. Business use, resale, rental,
+   distribution, modification and decompiling are not allowed without written
+   permission.
+   Music and MIDI files that you make or edit with the end product are not
+   covered by this licence. This licence gives no rights to other people's
+   music.
+
+4. Third-party parts
+   Parts made by others, such as .NET, NVorbis and the typefaces Barlow and Barlow
+   Condensed, keep their own licence, which takes priority for that part.
+
+5. No warranty
+   The work is provided as is, without warranty. EFEMAN is not liable for
+   damage caused by its use, as far as the law allows.
+
+6. Ending and law
+   Anyone who breaks this licence loses the right to use the end product.
+   Rights that the law gives you and that cannot be excluded, and rights that
+   follow from GitHub's terms, remain in force.
+
+
+----------------------------------------------------------------------
+TÜRKÇE
+----------------------------------------------------------------------
+
+1. Bu lisansın kapsamı
+   "Eser", betikler ve tasarımlar dahil, ZX Midi Studio projesi (eski adıyla
+   MIDI Studio 16) için yapılan her şeydir.
+   "Kod", eski sürümler, deneme kodu ve web sayfasının kodu dahil, tüm
+   sürümlerin kaynak kodudur.
+   "Son ürün", EFEMAN'ın yayımladığı hazır program ve tarayıcıda görünen
+   haliyle web sayfasıdır.
+
+2. Kod
+   Hiç kimseye kodu tamamen veya kısmen kullanma, kopyalama, değiştirme,
+   dağıtma, satma ya da başka bir esere ekleme izni verilmez. Kodun bir yerde
+   görünür olması izin anlamına gelmez. İzni yalnızca EFEMAN, önceden ve
+   yazılı olarak verebilir.
+
+3. Son ürün
+   Son ürünü kendin için, özel ve ticari olmayan amaçla kullanabilirsin. Yazılı izin olmadan ticari
+   kullanım, yeniden satış, kiralama, dağıtma, değiştirme ve kaynak koda geri
+   dönüştürme yasaktır.
+   Son ürünle oluşturduğun veya düzenlediğin müzik ve MIDI dosyaları bu
+   lisansın kapsamında değildir. Bu lisans, başkalarının müziği üzerinde hak
+   vermez.
+
+4. Başkalarına ait parçalar
+   .NET, NVorbis ile Barlow ve Barlow Condensed yazı tipleri gibi başkalarına ait
+   parçalar kendi lisanslarını korur; o parça için kendi lisansı geçerlidir.
+
+5. Garanti yoktur
+   Eser olduğu gibi, garantisiz sunulur. EFEMAN, yasaların izin verdiği
+   ölçüde, kullanımdan doğan zararlardan sorumlu değildir.
+
+6. Sona erme ve yasa
+   Bu lisansa uymayan kişi son ürünü kullanma hakkını kaybeder. Yasaların
+   sana tanıdığı vazgeçilemez haklar ile GitHub koşullarından doğan haklar
+   geçerli kalır.
+
+
+----------------------------------------------------------------------
+ESPAÑOL
+----------------------------------------------------------------------
+
+1. Qué cubre esta licencia
+   "La obra" es todo lo creado para el proyecto ZX Midi Studio (antes MIDI
+   Studio 16), incluidos los scripts y los diseños.
+   "El código" es todo su código fuente, de todas las versiones, incluidas
+   las antiguas, el código de prueba y el código de la página web.
+   "El producto final" es el programa terminado tal como lo publica EFEMAN,
+   y la página web tal como se ve en el navegador.
+
+2. El código
+   No se da permiso a nadie para usar, copiar, modificar, distribuir o vender
+   el código, ni para incluirlo en otra obra, en todo o en parte. Que el
+   código sea visible no significa que haya permiso. Solo EFEMAN puede dar
+   permiso, por escrito y de antemano.
+
+3. El producto final
+   Puedes usar el producto final para ti, de forma privada y no comercial. Sin permiso escrito no se permite el uso
+   comercial, la reventa, el alquiler, la distribución, la modificación ni la
+   descompilación.
+   La música y los archivos MIDI que crees o edites con el producto final no
+   están cubiertos por esta licencia. Esta licencia no da derechos sobre la
+   música de otras personas.
+
+4. Partes de terceros
+   Las partes de terceros, como .NET, NVorbis y las tipografías Barlow y Barlow
+   Condensed, conservan su propia licencia, que prevalece para esa parte.
+
+5. Sin garantía
+   La obra se ofrece tal cual, sin garantía. EFEMAN no responde de los daños
+   causados por su uso, en la medida en que la ley lo permita.
+
+6. Fin y ley
+   Quien incumpla esta licencia pierde el derecho a usar el producto final.
+   Los derechos irrenunciables que te da la ley y los que se derivan de las
+   condiciones de GitHub siguen vigentes.
